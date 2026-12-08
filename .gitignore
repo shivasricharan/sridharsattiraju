@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.netlify/
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env
+.env.*
+!.env.example
+# Never commit Google service-account credentials
+*service-account*.json
+*credentials*.json
+*.pem

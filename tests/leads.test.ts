@@ -56,6 +56,16 @@ describe("form handler", () => {
     expect((await send(post(valid))).status).toBe(200);
     expect(JSON.parse(fetchMock.mock.calls[0][1].body).to).toEqual(["owner@example.com"]);
   });
+  it("sends the row to Apps Script and trusts only an ok reply", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    vi.stubEnv("GOOGLE_APPS_SCRIPT_URL", "https://script.google.com/macros/s/test/exec");
+    vi.stubEnv("GOOGLE_APPS_SCRIPT_SECRET", "test-secret");
+    const fetchMock = vi.fn().mockResolvedValueOnce(Response.json({ ok: true })).mockResolvedValueOnce(Response.json({ ok: false }));
+    vi.stubGlobal("fetch", fetchMock);
+    expect((await send(post(valid))).status).toBe(200);
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body).row).toHaveLength(SHEET_COLUMNS.length);
+    expect((await send(post(valid))).status).toBe(503);
+  });
   it("silently drops honeypot submissions", async () => {
     const fetchMock = vi.fn();
     vi.stubGlobal("fetch", fetchMock);

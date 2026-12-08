@@ -46,6 +46,18 @@ async function appendToSheet(config: NonNullable<ReturnType<typeof serverEnv>["s
   });
 }
 
+async function sendToScript(config: NonNullable<ReturnType<typeof serverEnv>["script"]>, row: string[]) {
+  const res = await fetch(config.url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ secret: config.secret, row }),
+    signal: AbortSignal.timeout(15000),
+  });
+  // Apps Script answers 200 even on failure, so the body decides.
+  const json = (await res.json()) as { ok?: boolean };
+  if (!json.ok) throw new Error("Apps Script rejected the lead");
+}
+
 async function notify(config: NonNullable<ReturnType<typeof serverEnv>["mail"]>, lead: Lead) {
   const lines = [
     `Source: ${lead.source}`, `Name: ${lead.name}`, `Email: ${lead.email}`, `Phone: ${lead.phone}`,
@@ -69,9 +81,11 @@ async function notify(config: NonNullable<ReturnType<typeof serverEnv>["mail"]>,
 
 /** True only if the lead reached at least one destination, so none is silently lost. */
 export async function deliverLead(lead: Lead): Promise<boolean> {
-  const { sheets, mail } = serverEnv();
+  const { sheets, mail, script } = serverEnv();
   const tasks: [string, Promise<void>][] = [];
-  if (sheets) tasks.push(["sheet", appendToSheet(sheets, toRow(lead))]);
+  // Apps Script takes precedence so a lead is never written twice.
+  if (script) tasks.push(["script", sendToScript(script, toRow(lead))]);
+  else if (sheets) tasks.push(["sheet", appendToSheet(sheets, toRow(lead))]);
   if (mail) tasks.push(["email", notify(mail, lead)]);
   const results = await Promise.allSettled(tasks.map(([, p]) => p));
   results.forEach((r, i) => {

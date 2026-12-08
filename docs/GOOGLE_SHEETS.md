@@ -1,6 +1,17 @@
 # Google Sheets lead storage and email notification
 
-Use the business owner's Google account.
+Use the business owner's Google account. There are two options; Apps Script is the simpler one.
+
+## Option A: Apps Script (no Google Cloud project or Resend)
+
+1. Create a blank Google Sheet, then **Extensions > Apps Script**.
+2. Replace the editor contents with `google-apps-script/Code.gs` and save.
+3. Choose `setup` and click **Run**. Approve the permissions. Copy the secret from the execution log.
+4. **Deploy > New deployment > Web app**. Execute as **Me**, access **Anyone**. Copy the URL ending `/exec`. The secret is what stops other people writing to the sheet.
+5. In Netlify add `GOOGLE_APPS_SCRIPT_URL` and `GOOGLE_APPS_SCRIPT_SECRET` as secret variables, then redeploy.
+6. After editing the script, use **Deploy > Manage deployments > Edit > New version** so the URL stays the same.
+
+## Option B: service account
 
 1. At https://console.cloud.google.com create a project, for example `ss-works-leads`.
 2. Under **APIs & Services > Library**, enable **Google Sheets API**.

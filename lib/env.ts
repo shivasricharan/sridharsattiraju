@@ -8,6 +8,8 @@ const schema = z.object({
   GOOGLE_SERVICE_ACCOUNT_EMAIL: optionalEmail,
   GOOGLE_PRIVATE_KEY: optional,
   LEAD_NOTIFICATION_EMAIL: optionalEmail,
+  GOOGLE_APPS_SCRIPT_URL: z.preprocess((v) => (v === "" ? undefined : v), z.url({ protocol: /^https$/, hostname: /^script\.google\.com$/ }).optional()),
+  GOOGLE_APPS_SCRIPT_SECRET: optional,
   RESEND_API_KEY: optional,
   NOTIFICATION_FROM_EMAIL: optional,
 });
@@ -35,5 +37,9 @@ export function serverEnv(source: Record<string, string | undefined> = process.e
           from: e.NOTIFICATION_FROM_EMAIL || "SS Works website <onboarding@resend.dev>",
         }
       : null;
-  return { sheets, mail };
+  const script =
+    e.GOOGLE_APPS_SCRIPT_URL && e.GOOGLE_APPS_SCRIPT_SECRET
+      ? { url: e.GOOGLE_APPS_SCRIPT_URL, secret: e.GOOGLE_APPS_SCRIPT_SECRET }
+      : null;
+  return { sheets, mail, script };
 }

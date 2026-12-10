@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #000080;
+  --color-navy-deep: #0b0d4f;
+  --color-gold: #eeab04;
+  --color-gold-ink: #7a5600;
+  --color-ivory: #fbf8f1;
+  --color-sand: #f3eddf;
+  --color-sage: #e6ede8;
+  --color-teal: #2f6460;
+  --color-ink: #1d1f33;
+  --color-muted: #4d5066;
+  --color-line: #ddd5c2;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-source), system-ui, sans-serif;
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center rounded-full border-2 px-6 py-2 font-semibold no-underline transition-colors;
+}
+@utility link {
+  @apply font-semibold text-navy underline hover:text-teal;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ivory font-sans text-ink antialiased; font-size: 1.0625rem; line-height: 1.65; }
+  h1, h2, h3 { @apply font-serif text-navy-deep; line-height: 1.2; text-wrap: balance; }
+  h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); }
+  h3 { font-size: 1.25rem; }
+  a { text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--color-navy); outline-offset: 3px; box-shadow: 0 0 0 6px var(--color-gold); }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .section { @apply py-14 sm:py-20; }
+  .eyebrow { @apply mb-3 text-sm font-semibold tracking-[0.14em] text-gold-ink uppercase; }
+  .lead { @apply mt-5 max-w-2xl text-lg text-muted; }
+  .btn-primary { @apply btn border-navy bg-navy text-white hover:border-navy-deep hover:bg-navy-deep; }
+  .btn-secondary { @apply btn border-navy text-navy hover:bg-sand; }
+  .card { @apply rounded-2xl border border-line bg-white p-6; }
+  .field { @apply mt-1 block min-h-12 w-full rounded-lg border border-[#8d8777] bg-white px-3 py-2; }
+  .honeycomb { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='48.5' viewBox='0 0 84 48.5'%3E%3Cpath d='M0 24.25h14l14-24.25h28l14 24.25h14M14 24.25l14 24.25h28l14-24.25' fill='none' stroke='%23eeab04' stroke-opacity='.22'/%3E%3C/svg%3E"); }
+  .prose h2 { font-size: 1.4rem; @apply mt-8 mb-3; }
+  .prose p, .prose ul, .prose ol { @apply mb-4; }
+  .prose ul { @apply list-disc pl-6; }
+  .prose ol { @apply list-decimal pl-6; }
+  .prose a { @apply link; }
+}
+
+@keyframes rise { from { transform: translateY(10px); } }
+.rise { animation: rise 0.6s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

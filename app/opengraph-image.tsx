@@ -13,7 +13,7 @@ export default async function Image() {
     (
       <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", width: "100%", height: "100%", background: "#000080", color: "white", padding: 90 }}>
         {/* eslint-disable-next-line jsx-a11y/alt-text */}
-        <img src={`data:image/png;base64,${logo}`} width={660} height={239} />
+        <img src={`data:image/png;base64,${logo}`} width={660} height={189} />
         <div style={{ fontSize: 48, marginTop: 30 }}>{business.tagline}</div>
         <div style={{ fontSize: 30, marginTop: 40, color: "#eeab04" }}>{`${business.name} · ${business.designation} · ARN ${business.arn}`}</div>
       </div>

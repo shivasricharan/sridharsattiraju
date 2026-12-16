@@ -36,7 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {gaId && <Consent gaId={gaId} />}
         <JsonLd data={{ "@context": "https://schema.org", "@graph": [
           { "@type": "Organization", "@id": `${url}/#org`, name: "SS Works", slogan: business.tagline, url,
-            logo: `${url}/brand/logo.png`, email: business.email, telephone: business.phone, address },
+            logo: `${url}/brand/ss-works-logo.png`, email: business.email, telephone: business.phone, address },
           { "@type": "Person", "@id": `${url}/#person`, name: business.name, jobTitle: business.designation,
             worksFor: { "@id": `${url}/#org` }, image: `${url}/images/sridhar-square.jpg`, sameAs: [business.linkedin] },
         ] }} />

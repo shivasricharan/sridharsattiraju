@@ -48,4 +48,4 @@ Never describe SS Works as an investment adviser, fee-only, fiduciary, conflict-
 ## Photograph and logo
 `npm run assets` regenerates the crops from `scripts/source-portrait.jpg` (crop and resize only).
 Adjust the crop numbers in `scripts/make-portraits.mjs` if the photo is replaced.
-The logo is `public/brand/logo.png` (245 × 91). A larger or vector original would look sharper on high-density screens.
+The logo is `public/brand/ss-works-logo.png` (245 × 91). A larger or vector original would look sharper on high-density screens.

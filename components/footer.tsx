@@ -7,8 +7,7 @@ export function Footer({ analytics }: { analytics: boolean }) {
     <footer className="border-t-4 border-gold bg-sand">
       <div className="wrap grid gap-10 py-12 md:grid-cols-3">
         <div>
-          <Image src="/brand/logo.svg" alt="SS Works" width={180} height={60} unoptimized />
-          <p className="mt-2 font-semibold text-navy italic">{business.tagline}</p>
+          <Image src="/brand/logo.png" alt="SS Works, for serious money matters." width={200} height={74} unoptimized />
           <p className="mt-4">{business.name}, {business.credentials}<br />{registrationLine}</p>
         </div>
         <address className="not-italic">

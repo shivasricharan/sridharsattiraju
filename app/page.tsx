@@ -32,7 +32,7 @@ export default function Home() {
             </div>
           </div>
           <figure className="mx-auto w-full max-w-[360px] overflow-hidden rounded-2xl border border-line bg-white">
-            <Image src="/images/sridhar-editorial.jpg" alt={business.photoAlt} width={360} height={450} priority className="h-auto w-full" />
+            <Image src="/images/sridhar-editorial.jpg" alt={business.photoAlt} width={720} height={900} priority className="h-auto w-full" />
             <figcaption className="border-t-4 border-gold p-4">
               <strong className="font-serif text-xl text-navy-deep">{business.name}</strong><br />
               {business.credentials}<br />

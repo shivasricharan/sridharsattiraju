@@ -19,7 +19,7 @@ export default function About() {
       <PageHero eyebrow="About" crumb="About" path="/about" title="Money conversations should feel clearer, not more complicated." />
       <div className="wrap section grid gap-10 md:grid-cols-[minmax(0,300px)_1fr]">
         <div>
-          <Image src="/images/sridhar-about.jpg" alt={business.photoAlt} width={264} height={330} priority className="h-auto w-full max-w-[300px] rounded-2xl border border-line" />
+          <Image src="/images/sridhar-about.jpg" alt={business.photoAlt} width={600} height={750} priority className="h-auto w-full max-w-[300px] rounded-2xl border border-line" />
           <p className="mt-4"><a className="btn-primary" href={business.linkedin} target="_blank" rel="noopener noreferrer">Follow Sridhar on LinkedIn<span className="sr-only"> (opens in a new tab)</span></a></p>
         </div>
         <div className="max-w-2xl">

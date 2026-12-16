@@ -14,7 +14,7 @@ export function Header() {
     <div className="border-b border-line bg-ivory">
       <div className="wrap flex flex-wrap items-center justify-between gap-x-6 py-3 xl:max-w-7xl" onKeyDown={(e) => e.key === "Escape" && setOpenOn(null)}>
         <Link href="/" aria-label="SS Works home" className="block shrink-0">
-          <Image src="/brand/logo.png" alt="SS Works, for serious money matters." width={163} height={60} priority unoptimized />
+          <Image src="/brand/logo.png" alt="SS Works, for serious money matters." width={155} height={56} priority unoptimized />
         </Link>
         <button type="button" className="btn-secondary !min-h-11 !px-4 xl:hidden" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpenOn(open ? null : path)}>
           {open ? "Close" : "Menu"}

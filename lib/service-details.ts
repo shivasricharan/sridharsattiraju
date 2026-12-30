@@ -234,7 +234,7 @@ export const serviceDetails: ServiceDetail[] = [
       "Anyone who does not meet the regulatory minimum.",
       "Anyone who would be unsettled by a portfolio concentrated in a few holdings.",
     ],
-    related: ["pms-what-to-know", "understanding-investment-risk", "how-to-spot-investment-fraud"],
+    related: ["pms-what-to-know", "mutual-funds-pms-aif-sif-compared", "aif-basics", "sif-basics", "how-to-spot-investment-fraud"],
   },
 ];
 

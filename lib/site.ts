@@ -9,8 +9,6 @@ export const business = {
   credentials: "FCMA, CFP®",
   designation: "AMFI Regd. Mutual Fund Distributor",
   arn: "284175",
-  arnValidity: null as string | null,
-  euin: null as string | null,
   grievanceContact: null as string | null,
   email: "ssattiraju@gmail.com",
   phone: "+91 9701234739",

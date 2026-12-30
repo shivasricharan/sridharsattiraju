@@ -3,8 +3,7 @@
 This site is not a legal review. The owner, with a compliance adviser, should confirm each item.
 
 ## Registration and facts
-- [ ] ARN 284175 is current; validity date added
-- [ ] EUIN added, or confirmed not applicable
+- [ ] ARN 284175 is current
 - [ ] Grievance contact and response time added
 - [ ] GSTIN, address, email and phone verified
 - [ ] "CFP®" and "FCMA" usage meets FPSB India and ICMAI rules and memberships are current

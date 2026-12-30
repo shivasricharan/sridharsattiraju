@@ -116,7 +116,7 @@ export default function Home() {
           <h2 id="tools">Calculators and tools</h2>
           <p className="lead">Explore the arithmetic behind a goal using assumptions you choose. We never fill in a return for you.</p>
           <ul className="mt-6 flex flex-wrap gap-3">
-            {[["sip", "SIP"], ["step-up", "Step-up SIP"], ["lump-sum", "Lump sum"], ["goal", "Goal planner"], ["inflation", "Inflation"], ["retirement", "Retirement corpus"], ["cost-impact", "Cost impact"], ["readiness", "Investor Readiness Check"]].map(([id, label]) => (
+            {[["readiness", "Investor Readiness Check"], ["sip", "SIP"], ["step-up", "Step-up SIP"], ["lump-sum", "Lump sum"], ["goal", "Goal planner"], ["inflation", "Inflation"], ["retirement", "Retirement corpus"], ["cost-impact", "Cost impact"]].map(([id, label]) => (
               <li key={id}><Link className="btn-secondary bg-white" href={`/calculators#${id}`}>{label}</Link></li>
             ))}
           </ul>

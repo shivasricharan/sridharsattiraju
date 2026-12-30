@@ -2,14 +2,12 @@ import { business } from "@/lib/site";
 
 export function TrustStrip() {
   const items = [
-    ["FCMA", "Fellow Cost and Management Accountant"],
     ["CFP®", "Certified Financial Planner"],
     ["AMFI Regd.", `Mutual Fund Distributor · ARN ${business.arn}`],
-    ["Barkatpura", "Hyderabad, Telangana"],
   ];
   return (
     <section aria-label="Credentials" className="border-b border-line bg-white">
-      <ul className="wrap grid grid-cols-2 gap-x-6 gap-y-4 py-6 md:grid-cols-4">
+      <ul className="wrap flex flex-wrap gap-x-12 gap-y-4 py-6">
         {items.map(([k, v]) => (
           <li key={k} className="border-l-4 border-gold pl-3">
             <p className="font-serif text-xl text-navy-deep">{k}</p>

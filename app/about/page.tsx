@@ -3,7 +3,7 @@ import { ContactCta, PageHero } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
 import { business, registrationLine } from "@/lib/site";
 
-export const metadata = pageMeta("About Sridhar Sattiraju", "Sridhar Sattiraju, FCMA, CFP®, AMFI Regd. Mutual Fund Distributor (ARN 284175), and the SS Works approach.", "/about");
+export const metadata = pageMeta("About Sridhar Sattiraju", "Sridhar Sattiraju, CFP®, AMFI Regd. Mutual Fund Distributor (ARN 284175), and the SS Works approach.", "/about");
 
 const values = [
   ["Clarity", "Plain language, and time for questions."],

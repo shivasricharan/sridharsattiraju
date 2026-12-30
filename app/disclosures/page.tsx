@@ -16,10 +16,8 @@ const resources = [
 ];
 
 export default function Disclosures() {
-  const pending = "To be confirmed";
   const rows = [
     ["Name", business.name], ["Registration", business.designation], ["ARN", business.arn],
-    ["ARN valid until", business.arnValidity ?? pending], ["EUIN (where applicable)", business.euin ?? pending],
     ["GSTIN", business.gstin], ["Business address", addressLine], ["Email", business.email], ["Phone", business.phone],
   ];
   return (

@@ -1,7 +1,7 @@
 # Content management
 
 ## Business details
-Edit `lib/site.ts`. `arnValidity`, `euin` and `grievanceContact` are `null` until confirmed.
+Edit `lib/site.ts`. `grievanceContact` is `null` until confirmed.
 
 ## Biography and published writing
 Replace the paragraph marked in `app/about/page.tsx` with the owner-approved biography.

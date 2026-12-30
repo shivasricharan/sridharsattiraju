@@ -6,7 +6,7 @@ import { disclosures } from "@/lib/site";
 
 export const metadata = pageMeta("Calculators & Tools", "Educational SIP, step-up SIP, lump-sum, goal, inflation, retirement and cost-impact calculators with charts and side-by-side comparisons, and an Investor Readiness Check.", "/calculators");
 
-const links = [["sip", "SIP"], ["step-up", "Step-up SIP"], ["lump-sum", "Lump sum"], ["goal", "Goal planner"], ["inflation", "Inflation"], ["retirement", "Retirement"], ["cost-impact", "Cost impact"], ["readiness", "Readiness check"]];
+const links = [["readiness", "Readiness check"], ["sip", "SIP"], ["step-up", "Step-up SIP"], ["lump-sum", "Lump sum"], ["goal", "Goal planner"], ["inflation", "Inflation"], ["retirement", "Retirement"], ["cost-impact", "Cost impact"]];
 
 export default function CalculatorsPage() {
   return (
@@ -16,8 +16,8 @@ export default function CalculatorsPage() {
         <nav aria-label="Tools on this page" className="mb-8 flex flex-wrap gap-3">
           {links.map(([id, l]) => <a key={id} className="btn-secondary" href={`#${id}`}>{l}</a>)}
         </nav>
-        <Calculators />
-        <div className="mt-8"><ReadinessCheck /></div>
+        <ReadinessCheck />
+        <div className="mt-8"><Calculators /></div>
         <div className="mt-8"><RiskNote /></div>
       </div>
     </>

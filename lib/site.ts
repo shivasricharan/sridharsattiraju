@@ -6,7 +6,7 @@ export const business = {
   brand: "SS Works",
   tagline: "for serious money matters.",
   name: "Sridhar Sattiraju",
-  credentials: "FCMA, CFP®",
+  credentials: "CFP®",
   designation: "AMFI Regd. Mutual Fund Distributor",
   arn: "284175",
   grievanceContact: null as string | null,

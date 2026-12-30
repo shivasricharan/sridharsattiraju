@@ -53,7 +53,7 @@ export default function FirstConversation() {
           <section className="card" aria-labelledby="reach">
             <h2 id="reach" className="!text-xl">Ways to begin</h2>
             <p className="mt-3"><Link className="link" href="/contact">Send a message</Link><br /><a className="link" href={business.phoneHref}>Call {business.phone}</a><br /><a className="link break-all" href={`mailto:${business.email}`}>{business.email}</a></p>
-            <p className="mt-3 text-base text-muted">Related: <Link className="link" href="/checklists">checklists to prepare</Link> and <Link className="link" href="/how-i-am-paid">how SS Works is paid</Link>.</p>
+            <p className="mt-3 text-base text-muted">Related: <Link className="link" href="/checklists">checklists to prepare</Link> and <Link className="link" href="/disclosures">commission and conflict disclosure</Link>.</p>
           </section>
         </div>
       </div>

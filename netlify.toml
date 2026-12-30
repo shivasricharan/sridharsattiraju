@@ -5,7 +5,7 @@
 [build.environment]
   NODE_VERSION = "22"
   # Keep the temporary preview out of search engines. Set to "true" only at launch.
-  SITE_INDEXING = "false"
+  SITE_INDEXING = "true"
   SITE_URL = "https://sridharsattiraju.com"
 
 # Makes the Next.js adapter explicit so builds from GitHub serve the site correctly.

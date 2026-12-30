@@ -55,7 +55,10 @@ The logo is `public/brand/ss-works-logo.png` (245 × 91). A larger or vector ori
 - `/first-conversation`, `/how-i-am-paid`: edit the wording in `app/`. The statements about SS Works practice (for example that scheme-wise commission is available on request) must be confirmed by Sridhar.
 - `/glossary`: `lib/glossary.ts`. `/checklists`: `app/checklists/page.tsx`.
 - Homepage featured guides: `featured` list in `app/page.tsx`.
-- `scripts/articles-batch.py` produced the first 21 articles. All are `pending-owner-review`.
+- Articles are plain MDX files in `content/articles/`. Edit them directly.
 
 ## Approving articles
-Change `reviewStatus` to `approved` in each article once Sridhar has read it. At launch (`SITE_INDEXING=true`), only approved articles are shown.
+All 30 current articles are `approved` and publicly visible. For new ones, use `pending-owner-review` while a draft awaits review (it shows with a label and is hidden once `SITE_INDEXING=true`) and `approved` when cleared. `draft` is never shown.
+
+## Product articles and regulation
+The articles on NPS, bonds, FDs, ETFs, PMS, AIFs and SIFs state regulatory facts (minimums, categories, insurance limits). These change. Re-check them against current SEBI, RBI and PFRDA rules at least once a year and whenever a rule changes.

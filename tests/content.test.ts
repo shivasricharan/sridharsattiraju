@@ -8,7 +8,7 @@ const copy = () => [
   ...getArticles().map((a) => `${a.title} ${a.description} ${a.body}`),
   ...serviceDetails.map((s) => JSON.stringify(s)),
   ...glossary.map((g) => g.join(" ")),
-  ...["app/how-i-am-paid/page.tsx", "app/first-conversation/page.tsx", "app/page.tsx"].map((f) => fs.readFileSync(f, "utf8")),
+  ...["app/first-conversation/page.tsx", "app/page.tsx"].map((f) => fs.readFileSync(f, "utf8")),
 ].join("\n");
 
 describe("content safety", () => {

@@ -49,3 +49,13 @@ Never describe SS Works as an investment adviser, fee-only, fiduciary, conflict-
 `npm run assets` regenerates the crops from `scripts/source-portrait.jpg` (crop and resize only).
 Adjust the crop numbers in `scripts/make-portraits.mjs` if the photo is replaced.
 The logo is `public/brand/ss-works-logo.png` (245 × 91). A larger or vector original would look sharper on high-density screens.
+
+## Pages added in the content expansion
+- `/services/<slug>`: long guides, from `lib/service-details.ts`.
+- `/first-conversation`, `/how-i-am-paid`: edit the wording in `app/`. The statements about SS Works practice (for example that scheme-wise commission is available on request) must be confirmed by Sridhar.
+- `/glossary`: `lib/glossary.ts`. `/checklists`: `app/checklists/page.tsx`.
+- Homepage featured guides: `featured` list in `app/page.tsx`.
+- `scripts/articles-batch.py` produced the first 21 articles. All are `pending-owner-review`.
+
+## Approving articles
+Change `reviewStatus` to `approved` in each article once Sridhar has read it. At launch (`SITE_INDEXING=true`), only approved articles are shown.

@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-const pages = ["/", "/about", "/services", "/how-we-work", "/calculators", "/resources", "/resources/what-is-a-mutual-fund", "/faqs", "/contact", "/disclosures", "/privacy", "/terms"];
+const pages = ["/", "/about", "/services", "/how-we-work", "/calculators", "/resources", "/resources/what-is-a-mutual-fund", "/faqs", "/contact", "/disclosures", "/privacy", "/terms", "/first-conversation", "/how-i-am-paid", "/glossary", "/checklists", "/services/mutual-funds", "/services/pms"];
 
 for (const path of pages) {
   test(`${path}: accessible, one h1, no horizontal scroll`, async ({ page }) => {

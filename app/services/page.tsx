@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ContactCta, PageHero, RiskNote } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
 import { services } from "@/lib/services";
@@ -18,6 +19,7 @@ export default function Services() {
               ))}
             </dl>
             <p className="mt-4 border-l-4 border-gold bg-sand px-3 py-2">{s.disclosure}</p>
+            <p className="mt-4"><Link className="link" href={"/services/" + s.slug}>Read the full {s.name} guide<span className="sr-only"> (costs, risks and questions to ask)</span></Link></p>
           </article>
         ))}
         <div className="lg:col-span-2"><RiskNote /></div>

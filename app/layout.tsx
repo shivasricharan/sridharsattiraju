@@ -3,6 +3,7 @@ import { Fraunces, Source_Sans_3 } from "next/font/google";
 import { Consent } from "@/components/consent";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
+import { MobileContactBar } from "@/components/home-parts";
 import { JsonLd } from "@/components/ui";
 import { business, indexingAllowed, siteUrl } from "@/lib/site";
 import "./globals.css";
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header><Header /></header>
         <main id="main" tabIndex={-1}>{children}</main>
         <Footer analytics={!!gaId} />
+        <MobileContactBar />
         {gaId && <Consent gaId={gaId} />}
         <JsonLd data={{ "@context": "https://schema.org", "@graph": [
           { "@type": "Organization", "@id": `${url}/#org`, name: "SS Works", slogan: business.tagline, url,

@@ -52,7 +52,7 @@ The logo is `public/brand/ss-works-logo.png` (245 × 91). A larger or vector ori
 
 ## Pages added in the content expansion
 - `/services/<slug>`: long guides, from `lib/service-details.ts`.
-- `/first-conversation`, `/how-i-am-paid`: edit the wording in `app/`. The statements about SS Works practice (for example that scheme-wise commission is available on request) must be confirmed by Sridhar.
+- `/first-conversation`: edit the wording in `app/`. Commission disclosure lives only on `/disclosures`.
 - `/glossary`: `lib/glossary.ts`. `/checklists`: `app/checklists/page.tsx`.
 - Homepage featured guides: `featured` list in `app/page.tsx`.
 - Articles are plain MDX files in `content/articles/`. Edit them directly.

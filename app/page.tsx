@@ -98,7 +98,7 @@ export default function Home() {
           <div className="rounded-2xl border border-white/25 p-6">
             <h3 className="!text-white">Open about how we are paid</h3>
             <p className="mt-2 text-white/85">A distributor earns commission from fund houses on regular plans. That creates a conflict of interest, and you should hear about it before you decide anything.</p>
-            <p className="mt-4"><Link href="/how-i-am-paid" className="font-semibold text-gold underline">Read how SS Works is paid</Link></p>
+            <p className="mt-4"><Link href="/disclosures" className="font-semibold text-gold underline">Read the full disclosure</Link></p>
           </div>
         </div>
       </section>

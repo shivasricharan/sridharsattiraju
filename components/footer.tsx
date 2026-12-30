@@ -19,7 +19,7 @@ export function Footer({ analytics }: { analytics: boolean }) {
         </address>
         <nav aria-label="Footer">
           <ul className="grid grid-cols-2 gap-x-4 gap-y-1">
-            {[...nav, { href: "/first-conversation", label: "First conversation" }, { href: "/how-i-am-paid", label: "How we are paid" }, { href: "/checklists", label: "Checklists" }, { href: "/glossary", label: "Glossary" }, { href: "/privacy", label: "Privacy Policy" }, { href: "/terms", label: "Terms of Use" }].map((n) => (
+            {[...nav, { href: "/first-conversation", label: "First conversation" }, { href: "/checklists", label: "Checklists" }, { href: "/glossary", label: "Glossary" }, { href: "/privacy", label: "Privacy Policy" }, { href: "/terms", label: "Terms of Use" }].map((n) => (
               <li key={n.href}><Link className="inline-block py-1" href={n.href}>{n.label}</Link></li>
             ))}
           </ul>

@@ -2,11 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
-import { RiskNote } from "@/components/ui";
+import { JsonLd, RiskNote } from "@/components/ui";
 import { authors } from "@/lib/authors";
 import { getArticles } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
-import { disclosures } from "@/lib/site";
+import { business, disclosures, siteUrl } from "@/lib/site";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => getArticles().map((a) => ({ slug: a.slug }));
@@ -26,6 +26,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const author = authors[a.author];
   return (
     <article className="wrap section max-w-3xl">
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.description,
+        datePublished: a.date.toISOString(), author: { "@type": "Person", name: business.name }, mainEntityOfPage: `${siteUrl()}/resources/${a.slug}` }} />
       <p><Link className="link" href="/resources">All resources</Link></p>
       <p className="eyebrow mt-6">{a.topic}</p>
       <h1>{a.title}</h1>
